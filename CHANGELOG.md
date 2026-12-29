@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.68.1](https://github.com/browserless/browserless/compare/v2.68.0...v2.68.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* answer page dialogs so the agent and BrowserQL don't freeze ([#5790](https://github.com/browserless/browserless/issues/5790)) ([e97dfd7](https://github.com/browserless/browserless/commit/e97dfd70e961c1c34426c58eb2f6da3c60b47df3))
+
+
+### Build System & Runtime
+
+* bump the github-actions group with 2 updates ([#5802](https://github.com/browserless/browserless/issues/5802)) ([7f676c0](https://github.com/browserless/browserless/commit/7f676c00b66c3d9da6bcd8a4e0e7fb75dfdd330b))
+* bump the minor-and-patch group with 2 updates ([#5803](https://github.com/browserless/browserless/issues/5803)) ([efd89ee](https://github.com/browserless/browserless/commit/efd89eee6ca555dffc9ca31e253b67c07eff4acb))
+* bump the minor-and-patch group with 4 updates ([#5801](https://github.com/browserless/browserless/issues/5801)) ([bf39142](https://github.com/browserless/browserless/commit/bf391428de94193f0d523fa1f19f68a1e34e5c0c))
+
 ## [2.68.0](https://github.com/browserless/browserless/compare/v2.67.0...v2.68.0) (2026-12-25)
 
 
